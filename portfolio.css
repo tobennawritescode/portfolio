@@ -1,0 +1,270 @@
+*{
+    margin: 0%;
+}
+.header{
+    z-index: 1000;
+    position: sticky;
+    top: 0%;
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+    padding: 1rem;
+    background-color: rgb(235, 245, 242);
+    border-bottom: black 1.5px solid;  
+}
+.hero_2{
+    display: flex;
+    background-color: rgb(199, 199, 199);
+    height: 600px;
+    padding: 2rem;
+    justify-content: center;
+}
+.hero_3{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+}
+.image-container{
+    background-image: url(images/WIN_20260811_13_18_43_Pro\ \(2\).jpg);
+    background-size: cover;
+    width: 400px;
+    height: 450px;
+    border-radius: 30px;
+    background-position: center; 
+}
+.approach{
+    width: 750px;
+    background-image: url(images/watch.jpeg);
+    background-size: cover;
+    height: 600px;
+}
+.Home{
+    display: flex;
+}
+.hero_4{
+    display: grid;
+    padding: 2rem;
+}
+.btn-1{
+    background-color: pink;
+    padding: 1em 2em;
+    width: 250px;
+    margin-top: 30px;
+    border: 1px black solid;
+    border-radius: 30px;
+    font-size:16px ;
+    
+}
+.text_1{
+    font-size: 30px;
+}
+.logo{
+    color: black;
+    text-decoration: none;
+    font-size: 35px;
+}
+h1{
+    font-size: 65px;
+}
+ul{
+    display: flex;
+    gap: 1em;  
+}
+li{
+    list-style-type: none;    
+}
+
+.a-tag{
+    text-decoration: none;  
+    color: black;
+}
+.a-element{
+    padding: 1rem;
+    color: aliceblue;
+    background-color: black;
+    border: 1px black solid;
+    border-radius: 30px;
+    text-decoration: none;
+    width: 200px;
+}
+.text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.case-study{
+    display: flex;
+    gap: 1em;
+    justify-content: center;
+    align-items: center;
+}
+.hero_9 .case-study a{
+    color: black;
+}
+.hero_10,.hero_11,.hero_12{
+    background-color: rgb(216, 202, 120);
+    border-radius: 30px;
+    padding: 1rem;
+    width:300px;
+    height: 300px;
+}
+.case{
+    position: relative;
+    bottom: 0%;
+}
+.hero_5{
+    padding: 5rem;
+    display: flex;
+    background-color: rgb(36, 36, 53);
+    gap: 1rem;
+    justify-content: space-evenly;
+    color: aliceblue;
+}
+.hero_9 h2{
+    padding: 4rem;
+    text-align: center;
+    font-size: 50px;
+    font-weight: 100;
+}
+.hero_9{
+    padding: 7rem;
+}
+.clients-the-main{
+    display: flex;
+    gap: 1rem;
+    justify-content: space-evenly;
+    padding: 1rem;
+}
+.hero_1
+ h2{
+    font-weight: 100;
+    padding: 3rem;
+}
+.hero_14{
+    padding: 7rem;
+    background-color: rgb(199, 199, 199);
+}
+.hero_14 h2{
+    padding: 10rem;
+    font-size: 50px;
+    font-weight: 100;
+}
+.collaborative{
+    
+    font-size: 25px;
+}
+.iterative{
+    font-size: 25px;
+}
+.hero_10,.hero_11,.hero_12{
+    display: grid;
+}
+.case-study h5{
+    font-size: 30px;
+    font-weight: 100;
+}
+.hero_2 h1{
+    font-size: 90px;
+    font-weight: 100;
+}
+.engineering-tools{
+    width: 100%;
+    height: auto;
+}
+.hero_16{
+    display: flex;
+}
+.hero_17{
+    width: 600px;
+    background-color: pink;
+    padding: 9rem;
+    display: grid;
+}
+.messi{
+    width: 700px;
+    height: 550px;
+}
+.consult-btn{
+    border: 1px black solid;
+    color: black;
+    text-decoration: none;
+    padding: 1em;
+    background-color: aliceblue;
+    border-radius: 30px;
+    width: 150px;
+    height: 35px;
+}
+.hero_16 .hero_17 h3{
+    font-size: 50px;
+    font-weight: 100;
+}
+form{
+    justify-content: center;
+    align-items: center;
+    background-color:burlywood;
+    padding: 7rem;
+    border-radius: 30px;
+    gap: 30px;
+    gap: 1rem;
+}
+.label{
+    display: flex;
+    gap: 20px;
+}
+.button{
+    background-color: chocolate;
+    padding: 1rem;
+    color:white;
+    margin-top: 30px;
+}
+input{
+    width: 400px;
+    height: 50px;
+    border-radius:30px;
+}
+.email{
+    width: 830px;
+    display: grid;
+}
+h6{
+    font-size: 30px;
+    font-weight: 100;
+    text-align: center;
+}
+.form{
+    padding: 4rem;
+}
+.FAQ-txt{
+    background-color: rgba(209, 182, 64, 0.404);
+    padding: 12rem;
+}
+.FAQ h5{
+    border-top: 1px black solid;
+    width: 350px;
+    border-bottom: 1px black solid;
+}
+.FAQ-txt h2{
+    text-align: center;
+    font-size: 60px;
+    font-weight: 100;
+    align-items: start;
+}
+.FAQ{
+    font-size: 20px;
+    font-weight: 100;
+}
+
+
+@media (width:365px) {
+    .hero_2{
+        height: 900px;
+    }
+}
+footer{
+    background-color: red;
+    padding: 1em;
+}
+

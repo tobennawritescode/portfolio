@@ -1,0 +1,58 @@
+*{
+    margin:0% ;
+}
+body{
+    background-color:black;
+    color: aliceblue;
+    line-height: 50px;
+}
+h1{
+    font-size: 40px;
+    font-weight: 100;
+}
+.logo{
+    text-decoration: none;
+    font-size: 35px;
+    font-weight: 100;
+    color: rgb(0, 0, 0);
+}
+a{
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 100;
+    color: rgb(0, 0, 0);
+}
+header{
+    padding:1rem;
+    background-color: rgb(255, 255, 255);
+    border-bottom: 1px black solid ;
+    position: sticky;
+    top: 0%;
+}
+img{
+    height: 200px;
+    width: 200px;
+    border-radius:50px ;
+}
+
+.hero{
+    border: 1px rgb(20, 20, 20) solid;
+    border-radius: 30px;
+    width: 800px;
+    padding:2rem;
+    margin: 3%;
+}
+.introductory-txt{
+    padding: 2rem;
+    font-size: 30px;
+    font-weight: 100;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+}
+ul{
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+}

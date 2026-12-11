@@ -1,0 +1,52 @@
+
+#p1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-transform: uppercase;
+}
+ul{
+    display:flex;
+    gap:3rem;
+}
+header{
+    padding: 1rem;
+    border-bottom: 1px rgb(21, 22, 22) solid;
+    background-color: rgb(0, 0, 0);
+    position: sticky;
+    top: 0%;
+}
+li{
+    list-style-type: none;
+}
+li:hover{
+    animation-name:rotate;
+    animation-duration: 1s;
+}
+@keyframes rotate{
+    50%{transform: rotate(360deg);}
+}
+a{
+    border: 5px aqua solid;
+    color: aliceblue;
+    padding: 10px;
+    text-decoration: none;
+}
+h1,h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 800;
+}
+body{
+    background: black;
+    color: aliceblue;
+}
+h1{
+    text-align: center;
+    color: aqua;
+    font-size: 80px;
+    font-family: 'Times New Roman', Times, serif;
+}
+h3{
+    text-align: center;
+}
+h2{
+    color:aqua ;
+}
