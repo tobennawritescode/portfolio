@@ -22,7 +22,7 @@ li:hover{
     animation-duration: 1s;
 }
 @keyframes rotate{
-    50%{transform: rotate(360deg);}
+    from{transform: rotate(360deg);}
 }
 a{
     border: 5px aqua solid;
